@@ -25,3 +25,17 @@ $ git push -u origin main
 
 $ git log
 
+git checkout -b origin/branch2
+
+cat  > file1.txt
+
+cat  > file2.txt
+
+git checkout -b branch2
+
+git add .
+
+git commit -m "pushing in another branch"
+git push -u origin branch
+git log
+
