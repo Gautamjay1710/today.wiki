@@ -36,6 +36,8 @@ git checkout -b branch2
 git add .
 
 git commit -m "pushing in another branch"
-git push -u origin branch
+
+git push -u origin branch2
+
 git log
 
