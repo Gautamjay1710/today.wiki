@@ -41,3 +41,4 @@ git push -u origin branch2
 
 git log
 
+git pull origin branch2
